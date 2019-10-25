@@ -3,8 +3,13 @@ Javascript REPL extension can be activated on the following file types: (.js, .t
 ### Start in existed file
 
 - By pressing cmd(or ctrl) + shift + l as a shortcut or by using the command "JS Repl: Run"
-- By pressing the start indicator at the top right corner of their current editor ![vscode-javascript-repl start repl in current file](https://github.com/axilleasiv/vscode-javascript-repl-docs/blob/master/wiki/icon-start.jpg)
-- By pressing right-click in their current editor area, and select the command "JS Repl: Run" ![vscode-javascript-repl start repl by right-click](https://github.com/axilleasiv/vscode-javascript-repl-docs/blob/master/wiki/cmd-context-not-started.jpg)
+- By pressing the start indicator at the top right corner of their current editor 
+
+![vscode-javascript-repl start repl in current file](https://github.com/axilleasiv/vscode-javascript-repl-docs/blob/master/wiki/icon-start.jpg)
+
+- By pressing right-click in their current editor area, and select the command "JS Repl: Run" 
+
+![vscode-javascript-repl start repl by right-click](https://github.com/axilleasiv/vscode-javascript-repl-docs/blob/master/wiki/cmd-context-not-started.jpg)
 
 
 
@@ -12,8 +17,13 @@ Javascript REPL extension can be activated on the following file types: (.js, .t
 
 Users that have more than one different repl session can stop a specific session
 - By using the command: "JS Repl: Stop on Current File".
-- By pressing the stop indicator at the top right corner of their current editor that they want to stop ![vscode-javascript-repl stop current session](https://github.com/axilleasiv/vscode-javascript-repl-docs/blob/master/wiki/icon-stop.jpg)
-- By pressing right-click in their current editor area, and select the command "JS Repl: Stop on Current File" ![vscode-javascript-repl stop repl by right-click](https://github.com/axilleasiv/vscode-javascript-repl-docs/blob/master/wiki/cmd-context-started.jpg)
+- By pressing the stop indicator at the top right corner of their current editor that they want to stop 
+
+![vscode-javascript-repl stop current session](https://github.com/axilleasiv/vscode-javascript-repl-docs/blob/master/wiki/icon-stop.jpg)
+
+- By pressing right-click in their current editor area, and select the command "JS Repl: Stop on Current File" 
+
+![vscode-javascript-repl stop repl by right-click](https://github.com/axilleasiv/vscode-javascript-repl-docs/blob/master/wiki/cmd-context-started.jpg)
 
 If they want to stop all active repl sessions, they can select the command: "JS Repl: Stop for all files"
 
