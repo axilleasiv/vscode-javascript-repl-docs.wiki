@@ -1,6 +1,4 @@
-Javascript REPL extension can be activated on the following file types: .js, .ts, .coffee, .jsx, .tsx, .vue
-
-Users that have installed the extension, can use the following commands.
+Javascript REPL extension can be activated on the following file types: (.js, .ts, .coffee, .jsx, .tsx, .vue). Users that have installed the extension, can use the following commands.
 
 ### Start
 
