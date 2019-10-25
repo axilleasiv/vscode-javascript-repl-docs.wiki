@@ -5,4 +5,6 @@ But some of the code is already available in public.
 
 - For asset bundling the extensions uses under the hood a modified version of [Parcel](https://parceljs.org/) bundler. Someone can find the modified version at the following [branch](https://github.com/axilleasiv/parcel).
 - For code coverage, it uses a modified version of the istanbuljs library. Someone can find the modified version at the following [branch](https://github.com/axilleasiv/istanbuljs)
-- For transforming console.logs and comment logs in users's code, the extension uses the following [babel-plugin](https://github.com/axilleasiv/babel-plugin-transform-custom-console)
+- For transforming console.logs and comment logs in users' code, the extension uses the following [babel-plugin](https://github.com/axilleasiv/babel-plugin-transform-custom-console)
+
+If someone worries about analytics data or something else about the code that is not open-sourced yet, they could if they want to check the minified version of the extension. They would not find any post request to be happening or any plugin that collects user's data.
