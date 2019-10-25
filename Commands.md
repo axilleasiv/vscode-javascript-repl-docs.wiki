@@ -14,11 +14,21 @@ If they want to stop all active repl sessions, they can select the command: "JS 
 
 ### Starting a repl session with an empty file
 
-Users can select the following commands based on the type of file that they want to play
+Users can select the following commands based on the type of code that they want to test
 
 - "JS Repl: New Javascript File (.js)"
 - "JS Repl: New React File (.jsx)"
 - "JS Repl: New TypeScript File (.ts)"
 - "JS Repl: New TypeScript React File (.tsx)"
 - "JS Repl: New CoffeeScript File (.coffee)"
+
+### Show Value
+
+Users can show the value of expression without to print console.log or use the special comment. They need to select the expression in their editor and run the vscode command "JS Repl: Show Value" in order to print the value in the editor and log explorer. These logged values are not permanent and after their next edit, neither are printed in their editors nor are shown in the log Explorer at the left. 
+
+Besides, if they can select and print more than one value.
+
+### Copy Value
+
+Users can copy the return value of the desired expression by selecting the expression in their editor and after that to run the command "JS Repl: Copy Value" in vscode. If more than one expression is selected, the value of the first selected expression is saved to their clipboard.
 
