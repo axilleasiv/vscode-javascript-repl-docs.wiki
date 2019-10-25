@@ -1,8 +1,11 @@
 Javascript REPL extension can be activated on the following file types: (.js, .ts, .coffee, .jsx, .tsx, .vue). Users that have installed the extension, can use the following commands.
 
-### Start
+### Start in existed file
 
-By pressing cmd(or ctrl) + shift + l as a shortcut or by using the command "JS Repl: Run" 
+- By pressing cmd(or ctrl) + shift + l as a shortcut or by using the command "JS Repl: Run"
+- By using the start indicator at the top right corner of your current editor ![vscode-javascript-repl start repl in current file](https://github.com/axilleasiv/vscode-javascript-repl-docs/blob/master/wiki/icon-start.jpg)
+
+
 
 ### Stop
 
