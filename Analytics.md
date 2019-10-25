@@ -1,1 +1,0 @@
-Javascript REPL extension does not collect any analytics data about the users or the kind of use that they are doing. So, it is difficult to monitor errors that have happened during their repl sessions.
