@@ -55,3 +55,7 @@ If users have log explorer active in their config file, they can inspect nested 
 
 ![vscode-javascript-repl stop repl by right-click](https://github.com/axilleasiv/vscode-javascript-repl-docs/blob/master/wiki/cmd-context-started.jpg)
 
+### Show logs or copy values from explorer
+If users have log explorer active in their config file, they can press right-click to a value(error or log) and select from the context menu neither "JS Repl: Copy Value" or "JS Repl: Show Log". The show log option moves their cursor position in the editor at logline of value. If the editor is closed, it will be revealed.
+
+
