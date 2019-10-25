@@ -17,4 +17,8 @@ If they want to stop all active repl sessions, they can select the command: "JS 
 Users can select the following commands based on the type of file that they want to play
 
 - "JS Repl: New Javascript File (.js)"
+- "JS Repl: New React File (.jsx)"
+- "JS Repl: New TypeScript File (.ts)"
+- "JS Repl: New TypeScript React File (.tsx)"
+- "JS Repl: New CoffeeScript File (.coffee)"
 
