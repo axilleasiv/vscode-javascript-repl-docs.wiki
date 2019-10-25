@@ -4,6 +4,7 @@ Javascript REPL extension can be activated on the following file types: (.js, .t
 
 - By pressing cmd(or ctrl) + shift + l as a shortcut or by using the command "JS Repl: Run"
 - By using the start indicator at the top right corner of your current editor ![vscode-javascript-repl start repl in current file](https://github.com/axilleasiv/vscode-javascript-repl-docs/blob/master/wiki/icon-start.jpg)
+- By pressing right-click in your current editor area, and select the command "JS Repl: Run" ![vscode-javascript-repl start repl by right-click](https://github.com/axilleasiv/vscode-javascript-repl-docs/blob/master/wiki/cmd-context-not-started.jpg)
 
 
 
