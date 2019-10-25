@@ -1,5 +1,3 @@
-## Credits
-
 The icons that I used are not mine, so I would like to say thank you to the following sources or persons:
 
 - [Flaticon](https://www.flaticon.com/authors/freepik)
