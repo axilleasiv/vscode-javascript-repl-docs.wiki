@@ -47,3 +47,9 @@ Besides, if they can select and print more than one value.
 
 Users can copy the return value of the desired expression by selecting the expression in their editor and after that to run the command "JS Repl: Copy Value" in vscode. If more than one expression is selected, the value of the first selected expression is saved to their clipboard.
 
+### Reveal values in log explorer
+
+If users have log explorer active in their config file, they can inspect nested objects or arrays in the log explorer at the left. So if they run the command "JS Repl: Reveal in explorer" and the cursor position of their current editor has a printed log, the value is revealed expanded in log explorer. Users can do the same thing by pressing right-click in their current editor area, and select the command "JS Repl: Reveal in explorer" in the context menu. 
+
+![vscode-javascript-repl stop repl by right-click](https://github.com/axilleasiv/vscode-javascript-repl-docs/blob/master/wiki/cmd-context-started.jpg)
+
