@@ -1,4 +1,4 @@
-Javascript REPL extension does not send any analytics data about the users or the kind of use that they are doing. So, it is difficult to monitor errors that have happened during their repl sessions. For this reason, the extension trys to collect errors that have happened during their session. It depends on users if they want to report these issues and add this data or part of this data to the reported issue.
+Javascript REPL extension does not send any analytics data about the users or the kind of use that they are doing. So, it is difficult to monitor errors that have happened during their repl sessions. For this reason, the extension tries to collect errors that have happened during their session. It depends on users if they want to report these issues and add this data or part of this data to the reported issue.
 
 At this early stage, it is sure that bugs will be revealed. So if an error occurs during your session window information like the following will be shown. You can ignore it, or open the log for your session who looks like the following example
 
@@ -52,3 +52,4 @@ At this early stage, it is sure that bugs will be revealed. So if an error occur
       }
     },
 ```
+It will be very helpful, if you report an issue about a problem that you had during your repl sessions, and is really appreciated, if you provide any feedback about the extension user experience ♡
