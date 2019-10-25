@@ -3,7 +3,7 @@ Users can press cmd +, (ctrl +, in windows) and after that it type 'javascript-r
 ![vscode-javascript-repl list of available commands](https://github.com/axilleasiv/vscode-javascript-repl-docs/blob/master/wiki/configuration.jpg)
 
 ### Apply Results
-Apply results on activity
+After which activity the logs or errors, will be applied to the editor or the explorer window on the left. Users can select between onEdit or onSave
 
 ### Context
 
@@ -11,11 +11,11 @@ The way that the results received. The Node option evaluates the results to sepa
 
 ### Coverage
 
-Show the coverage
+Show the coverage gutters at the left of the line numbers or your editor
 
 ### Coverage Times
 
-Show the number of times that lines has been executed during runtime (coverage option above must be true)
+Show the number of times that lines have been executed during runtime (coverage option above must be true)
 
 ### Explorer
 
@@ -48,5 +48,3 @@ Clear the previous results on the output channel
 ### Use Workers
 
 Use parcel workers for faster results in bigger projects
-
-###
