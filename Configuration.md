@@ -1,3 +1,52 @@
 Users can press cmd +, (ctrl +, in windows) and after that it type 'javascript-repl', they can change the configuration that they prefer
 
 ![vscode-javascript-repl list of available commands](https://github.com/axilleasiv/vscode-javascript-repl-docs/blob/master/wiki/configuration.jpg)
+
+### Apply Results
+Apply results on activity
+
+### Context
+
+The way that the results received. The Node option evaluates the results to separate child_process, so use this option if you have any problems with the VM option.
+
+### Coverage
+
+Show the coverage
+
+### Coverage Times
+
+Show the number of times that lines has been executed during runtime (coverage option above must be true)
+
+### Explorer
+
+Show logs on the explorer window
+
+### Explorer Focus
+
+Focus on explorer window, on a reveal of a log in the editor
+
+### Explorer Reveal
+
+Reveal explorer view window, on start automatically
+
+### Gutters
+
+Change colors of coverage gutters
+
+### Logs
+
+Change colors of log messages or errors
+
+### Output Channel
+
+Output all result to an output channel
+
+### Output Channel Clear
+
+Clear the previous results on the output channel
+
+### Use Workers
+
+Use parcel workers for faster results in bigger projects
+
+###
