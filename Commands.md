@@ -1,4 +1,6 @@
-Javascript REPL extension can be activated on the following file types: (.js, .ts, .coffee, .jsx, .tsx, .vue). Users that have installed the extension, can use the following commands.
+Javascript REPL extension can be activated on the following file types: (.js, .ts, .coffee, .jsx, .tsx, .vue). Users that have installed the extension, if the press in vscode cmd(or ctrl) + shift + p and type "JS Repl:" in command window, they will see the list of available commands
+
+![vscode-javascript-repl list of available commands](https://github.com/axilleasiv/vscode-javascript-repl-docs/blob/master/wiki/commands.jpg)
 
 ### Start in existed file
 
