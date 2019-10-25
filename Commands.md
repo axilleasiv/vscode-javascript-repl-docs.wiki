@@ -1,3 +1,20 @@
+Javascript REPL extension can be activated on the following file types: .js, .ts, .coffee, .jsx, .tsx, .vue
+
+Users that have installed the extension, can use the following commands.
+
 ### Start
 
-By pressing cmd(or ctrl) + shift + l as shortcut or by using the command "JS Repl: Run" and by using console.log statement,you can display the result of whatever expression you want (Variable, Function, Object etc..). JS Repl can be activated on file types(.js, .ts, .coffee, .jsx, .tsx, .vue) or by launching "JS Repl: New ..." available commands.
+By pressing cmd(or ctrl) + shift + l as a shortcut or by using the command "JS Repl: Run" 
+
+### Stop
+
+Users that have more than one different repl session can stop a specific session by using the command: "JS Repl: Stop on Current File". 
+
+If they want to stop all active repl sessions, they can select the command: "JS Repl: Stop for all files"
+
+### Starting a repl session with an empty file
+
+Users can select the following commands based on the type of file that they want to play
+
+- "JS Repl: New Javascript File (.js)"
+
