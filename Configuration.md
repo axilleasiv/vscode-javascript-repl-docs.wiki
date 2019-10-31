@@ -11,7 +11,7 @@ The way that the results received. The Node option evaluates the results to sepa
 
 ### Coverage
 
-Show the coverage gutters at the left of the line numbers or your editor. If users have enabled this, they can use any comment of Istanbul in their code
+Show the coverage gutters at the left of the line numbers of the editor. If users have enabled this, they can use any comment of Istanbul in their code
 
 ```js
   /* istanbul ignore next */ or any other comments of istanbul
