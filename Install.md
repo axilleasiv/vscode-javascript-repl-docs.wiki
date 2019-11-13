@@ -2,4 +2,4 @@ Users can search from their vscode editor for the extension with name Javascript
 
 🎉 https://marketplace.visualstudio.com/items?itemName=achil.vscode-javascript-repl
 
-Javascript repl **requires** node.js(>= 10.15.0) to be installed.
+Javascript REPL **requires node.js(>= 10.15.0)** to be installed.
