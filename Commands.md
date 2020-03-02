@@ -27,7 +27,9 @@ Users that have more than one different repl session can stop a specific session
 
 ![vscode-javascript-repl stop repl by right-click](https://github.com/axilleasiv/vscode-javascript-repl-docs/blob/master/wiki/cmd-context-started.jpg)
 
-If they want to stop all active repl sessions, they can select the command: "JS Repl: Stop for all files"
+### Stop all
+
+Users that have more than one different repl sessions they can stop all active repl sessions by typing the command: "JS Repl: Stop for all files"
 
 ### Starting a repl session with an empty file
 
