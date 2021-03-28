@@ -1,0 +1,9 @@
+All the times that I have visited the MDN web docs, I always remembered an upcoming feature that I had somewhere in my notes and I would like to support. Although in some of the examples of MDN web you can edit and run the code and see the result, this is not happening to most of them and I think that the experience to run these examples through the extension is superior. 
+
+Initially, I was thinking to somehow get the data from MDN and transform the code blocks to JavaScript and render the javascript code to Repl extension but as I was developing a [new feature](https://github.com/axilleasiv/vscode-javascript-repl-docs/wiki/Markdown-code-blocks) to run and evaluate code blocks inside markdown files, it was the time to revisit this feature that I had in my notes. So I built this over the 'markdown' feature and I think that is very convenient to have all the information available as markdown and practice with the code blocks.
+
+Users can now browse the MDN Web Docs as markdown files with preview or not and play with code through the extension. By using the command `JS Repl: Docs` to test it and practice without the preview enabled and by using the command `JS Repl: Docs with preview` for those that want to have a preview of the markdown code besides their file.
+
+Users can also practice with the official Typescript, CoffeeScript, Node.js, lodash, RxJS and Ramda documentation. The HTML data of all the available documentation is served through the [devdocs.io](https://devdocs.io/) API.
+
+Finally, as users are practicing through the docs the last 100 Recent Items are available in order to browse again quickly.
