@@ -8,7 +8,7 @@ console.log("We ♡ JavaScript!");
 
 ## Playground for MDN Web Docs and not only
 
-All the times that I have visited the MDN web docs, I always remembered an upcoming feature that I had somewhere in my notes and I would like to support. Although in some of the examples of MDN web you can edit and run the code and see the result this is not happening to most of them and I think that the experience to run these examples through the extension is superior. Users can now browse the MDN Web Docs as markdown files with preview or not and play with code through the extension. You can run the command `JS Repl: Docs` to test it and practice. Users can also practice with the official Typescript, CoffeeScript, Node.js, lodash, RxJS, and Ramda documentation.
+All the times that I have visited the MDN web docs, I always remembered an upcoming feature that I had somewhere in my notes and I would like to support. Although in some of the examples of MDN web you can edit and run the code and see the result this is not happening to most of them and I think that the experience to run these examples through the extension is superior. Users can now browse the MDN Web Docs as markdown files with preview or not and play with code through the extension. You can run the command `JS Repl: Docs` to test it and practice. Users can also practice with the official Typescript, CoffeeScript, Node.js, lodash, RxJS, and Ramda documentation. [Learn more](https://github.com/axilleasiv/vscode-javascript-repl-docs/wiki/Playground-for-MDN-Web)
 
 
 ## Description
