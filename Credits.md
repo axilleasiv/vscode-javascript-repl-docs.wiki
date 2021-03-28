@@ -1,5 +1,6 @@
 The icons that I used are not mine, so I would like to say thank you to the following sources or persons:
 
+- [devdocs.io](https://devdocs.io/) and [freecodecamp](https://www.freecodecamp.org/)
 - [Flaticon](https://www.flaticon.com/authors/freepik)
 - [Dave Gandy on flaticon](https://www.flaticon.com/authors/dave-gandy)
 - [Vaaddin on flaticon](https://www.flaticon.com/authors/vaadin)
