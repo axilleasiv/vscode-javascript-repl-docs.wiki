@@ -14,9 +14,18 @@ function delay(ms) {
 })()
 ```
 
-Users can create a performance mark by using the `//?=markName`. After they create a mark they can measure the performance from this expression until one other by referencing the `markName` as the example below.
+Users can create a performance mark by using the `//?=markName`. They can choose whatever name they want for their mark name. After they create a mark they can measure the performance from this expression until one other by referencing the start mark's name like the examples below.
 
 ```js
+function delay(ms) {
+  return new Promise(resolve => setTimeout(resolve, ms));
+}
+
+(async function() {
+  let beforeDelay; //?=myFirstMark
+  await delay(1000); //?myFirstMark
+})()
+
 setTimeout(() => {
   const oneExpression = 1; //?=markName
   setTimeout(() => {
